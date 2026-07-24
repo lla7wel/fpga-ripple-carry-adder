@@ -2,6 +2,8 @@
 
 [![verify](https://github.com/lla7wel/fpga-ripple-carry-adder/actions/workflows/ci.yml/badge.svg)](https://github.com/lla7wel/fpga-ripple-carry-adder/actions/workflows/ci.yml)
 
+**Portfolio case study:** [verified FPGA systems and evidence](https://www.mohamedelbahlool.com/en/work/fpga-digital-logic/)
+
 A 1-bit full adder and a 4-bit ripple-carry adder in VHDL, verified in
 simulation and on real hardware (Digilent Basys 3, Artix-7 XC7A35T). The
 design was validated three ways:
